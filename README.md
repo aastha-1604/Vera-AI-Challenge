@@ -2,6 +2,7 @@
 # VERA — Magicpin AI Challenge Ready Project
 
 A stateful FastAPI implementation of the Magicpin VERA challenge contract, plus an interactive browser control room for local testing.
+Try deployed application : https://magicpin-ai-challenge-oc5n.onrender.com/
 
 ## What is already implemented
 
